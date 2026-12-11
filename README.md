@@ -10,6 +10,7 @@ index.html          Página principal
 css/styles.css      Estilos
 js/main.js          Menú móvil, animaciones y formulario de contacto
 assets/             Logo, íconos e imagen para redes (og-image.png)
+fonts/              Tipografías Space Grotesk e Inter (licencia libre OFL), alojadas en el sitio
 .htaccess           Seguridad, HTTPS y caché para hosting Apache (Hostinger, DonWeb, cPanel)
 _headers            Lo mismo para Netlify / Cloudflare Pages
 vercel.json         Lo mismo para Vercel
